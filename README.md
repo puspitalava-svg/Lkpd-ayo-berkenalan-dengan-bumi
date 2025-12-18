@@ -1,0 +1,1 @@
+# Lkpd-ayo-berkenalan-dengan-bumi
